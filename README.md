@@ -1,15 +1,15 @@
-- [[#// LANCER LE DECK BUILDER|// LANCER LE DECK BUILDER]]
-- [[#// DESCRIPTION DU PROTOCOLE|// DESCRIPTION DU PROTOCOLE]]
-- [[#// RÉSULTATS DES ANALYTICS|// RÉSULTATS DES ANALYTICS]]
-	- [[#// RÉSULTATS DES ANALYTICS#// DISTRIBUTIONS DES COÛTS|// DISTRIBUTIONS DES COÛTS]]
-	- [[#// RÉSULTATS DES ANALYTICS#// COMPOSITION DES DECKS|// COMPOSITION DES DECKS]]
-		- [[#// COMPOSITION DES DECKS#// ATTAQUE|// ATTAQUE]]
-		- [[#// COMPOSITION DES DECKS#// DEFENSE|// DEFENSE]]
-		- [[#// COMPOSITION DES DECKS#// CAPACITÉS|// CAPACITÉS]]
-		- [[#// COMPOSITION DES DECKS#// COÛTS|// COÛTS]]
-- [[#// ANALYSE CRITIQUE|// ANALYSE CRITIQUE]]
-	- [[#// ANALYSE CRITIQUE#// COMPLEXITÉ ET VITESSE D'EXECUTION|// COMPLEXITÉ ET VITESSE D'EXECUTION]]
-	- [[#// ANALYSE CRITIQUE#// FONCTIONNEMENT DU PROGRAMME|// FONCTIONNEMENT DU PROGRAMME]]
+- [// LANCER LE DECK BUILDER](#-lancer-le-deck-builder)
+- [// DESCRIPTION DU PROTOCOLE](#-description-du-protocole)
+- [// RÉSULTATS DES ANALYTICS](#-r%C3%89sultats-des-analytics)
+	- [// DISTRIBUTIONS DES COÛTS](#-distributions-des-co%C3%9Bts)
+	- [// COMPOSITION DES DECKS](#-composition-des-decks)
+		- [// ATTAQUE](#-attaque)
+		- [// DEFENSE](#-defense)
+		- [// CAPACITÉS](#-capacit%C3%89s)
+		- [// COÛTS](#-co%C3%9Bts)
+- [// ANALYSE CRITIQUE](#-analyse-critique)
+	- [// COMPLEXITÉ ET VITESSE D'EXECUTION](#-complexit%C3%89-et-vitesse-dexecution)
+	- [// FONCTIONNEMENT DU PROGRAMME](#-fonctionnement-du-programme)
 ## // LANCER LE DECK BUILDER
 Assurez-vous d'avoir un interpréteur Lua installé sur votre machine (je recommande [LuaJIT](https://luajit.org)).
 
